@@ -1,6 +1,7 @@
 // LoginForm.jsx
 import React, { useState } from "react";
 import styled from "styled-components";
+import KakaoLogo from "../Img/kakaoimg.webp";
 
 const Container = styled.div`
   display: flex;
@@ -68,6 +69,16 @@ const SignUpButton = styled.button`
   border : none;
 `;
 
+const KakaoLoginButton = styled.button`
+  margin-top: 20px;
+  width: 300px;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+`;
+
+
 const Box = styled.div`
 margin-top:20px;
 `;
@@ -111,6 +122,14 @@ const LoginForm = () => {
           확인
         </Button>
       </form>
+
+        <KakaoLoginButton onClick={handleKakaoLogin}>
+        <img
+          src={KakaoLogo}
+          alt="카카오톡 로그인"
+          style={{ width: "100%", height: "50px", objectFit: "contain" }}
+        />
+      </KakaoLoginButton>
 
       <Box>
       <Label>처음 방문하셨나요?</Label>
